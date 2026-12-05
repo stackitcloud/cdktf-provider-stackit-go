@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/data-sources/telemetrylink stackit_telemetrylink}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/telemetrylink stackit_telemetrylink}.
 type DataStackitTelemetrylink interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -37,6 +37,7 @@ type DataStackitTelemetrylink interface {
 	// Experimental.
 	FriendlyUniqueId() *string
 	Id() *string
+	Labels() cdktf.StringMap
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -234,6 +235,16 @@ func (j *jsiiProxy_DataStackitTelemetrylink) Id() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataStackitTelemetrylink) Labels() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"labels",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataStackitTelemetrylink) Lifecycle() *cdktf.TerraformResourceLifecycle {
 	var returns *cdktf.TerraformResourceLifecycle
 	_jsii_.Get(
@@ -385,7 +396,7 @@ func (j *jsiiProxy_DataStackitTelemetrylink) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/data-sources/telemetrylink stackit_telemetrylink} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/telemetrylink stackit_telemetrylink} Data Source.
 func NewDataStackitTelemetrylink(scope constructs.Construct, id *string, config *DataStackitTelemetrylinkConfig) DataStackitTelemetrylink {
 	_init_.Initialize()
 
@@ -403,7 +414,7 @@ func NewDataStackitTelemetrylink(scope constructs.Construct, id *string, config 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/data-sources/telemetrylink stackit_telemetrylink} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/telemetrylink stackit_telemetrylink} Data Source.
 func NewDataStackitTelemetrylink_Override(d DataStackitTelemetrylink, scope constructs.Construct, id *string, config *DataStackitTelemetrylinkConfig) {
 	_init_.Initialize()
 

@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/resources/server stackit_server}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/server stackit_server}.
 type Server interface {
 	cdktf.TerraformResource
 	AffinityGroup() *string
@@ -24,6 +24,9 @@ type Server interface {
 	BootVolumeInput() interface{}
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
+	ConfigDrive() interface{}
+	SetConfigDrive(val interface{})
+	ConfigDriveInput() interface{}
 	// Experimental.
 	Connection() interface{}
 	// Experimental.
@@ -152,6 +155,7 @@ type Server interface {
 	ResetAgent()
 	ResetAvailabilityZone()
 	ResetBootVolume()
+	ResetConfigDrive()
 	ResetDesiredStatus()
 	ResetImageId()
 	ResetKeypairName()
@@ -265,6 +269,26 @@ func (j *jsiiProxy_Server) CdktfStack() cdktf.TerraformStack {
 	_jsii_.Get(
 		j,
 		"cdktfStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Server) ConfigDrive() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"configDrive",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Server) ConfigDriveInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"configDriveInput",
 		&returns,
 	)
 	return returns
@@ -671,7 +695,7 @@ func (j *jsiiProxy_Server) UserDataInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/resources/server stackit_server} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/server stackit_server} Resource.
 func NewServer(scope constructs.Construct, id *string, config *ServerConfig) Server {
 	_init_.Initialize()
 
@@ -689,7 +713,7 @@ func NewServer(scope constructs.Construct, id *string, config *ServerConfig) Ser
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/resources/server stackit_server} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/server stackit_server} Resource.
 func NewServer_Override(s Server, scope constructs.Construct, id *string, config *ServerConfig) {
 	_init_.Initialize()
 
@@ -718,6 +742,17 @@ func (j *jsiiProxy_Server)SetAvailabilityZone(val *string) {
 	_jsii_.Set(
 		j,
 		"availabilityZone",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Server)SetConfigDrive(val interface{}) {
+	if err := j.validateSetConfigDriveParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"configDrive",
 		val,
 	)
 }
@@ -1303,6 +1338,14 @@ func (s *jsiiProxy_Server) ResetBootVolume() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetBootVolume",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_Server) ResetConfigDrive() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetConfigDrive",
 		nil, // no parameters
 	)
 }

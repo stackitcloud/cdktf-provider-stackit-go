@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/data-sources/server stackit_server}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/server stackit_server}.
 type DataStackitServer interface {
 	cdktf.TerraformDataSource
 	AffinityGroup() *string
@@ -18,6 +18,7 @@ type DataStackitServer interface {
 	BootVolume() DataStackitServerBootVolumeOutputReference
 	// Experimental.
 	CdktfStack() cdktf.TerraformStack
+	ConfigDrive() cdktf.IResolvable
 	// Experimental.
 	ConstructNodeMetadata() *map[string]interface{}
 	// Experimental.
@@ -167,6 +168,16 @@ func (j *jsiiProxy_DataStackitServer) CdktfStack() cdktf.TerraformStack {
 	_jsii_.Get(
 		j,
 		"cdktfStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataStackitServer) ConfigDrive() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"configDrive",
 		&returns,
 	)
 	return returns
@@ -473,7 +484,7 @@ func (j *jsiiProxy_DataStackitServer) UserData() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/data-sources/server stackit_server} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/server stackit_server} Data Source.
 func NewDataStackitServer(scope constructs.Construct, id *string, config *DataStackitServerConfig) DataStackitServer {
 	_init_.Initialize()
 
@@ -491,7 +502,7 @@ func NewDataStackitServer(scope constructs.Construct, id *string, config *DataSt
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/data-sources/server stackit_server} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/server stackit_server} Data Source.
 func NewDataStackitServer_Override(d DataStackitServer, scope constructs.Construct, id *string, config *DataStackitServerConfig) {
 	_init_.Initialize()
 

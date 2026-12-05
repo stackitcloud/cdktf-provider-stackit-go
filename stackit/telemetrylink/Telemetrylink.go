@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/resources/telemetrylink stackit_telemetrylink}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/telemetrylink stackit_telemetrylink}.
 type Telemetrylink interface {
 	cdktf.TerraformResource
 	AccessToken() *string
@@ -56,6 +56,9 @@ type Telemetrylink interface {
 	// Experimental.
 	FriendlyUniqueId() *string
 	Id() *string
+	Labels() *map[string]*string
+	SetLabels(val *map[string]*string)
+	LabelsInput() *map[string]*string
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -139,6 +142,7 @@ type Telemetrylink interface {
 	ResetAccessTokenWoVersion()
 	ResetDescription()
 	ResetEnabled()
+	ResetLabels()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -381,6 +385,26 @@ func (j *jsiiProxy_Telemetrylink) Id() *string {
 	return returns
 }
 
+func (j *jsiiProxy_Telemetrylink) Labels() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Telemetrylink) LabelsInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labelsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_Telemetrylink) Lifecycle() *cdktf.TerraformResourceLifecycle {
 	var returns *cdktf.TerraformResourceLifecycle
 	_jsii_.Get(
@@ -552,7 +576,7 @@ func (j *jsiiProxy_Telemetrylink) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/resources/telemetrylink stackit_telemetrylink} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/telemetrylink stackit_telemetrylink} Resource.
 func NewTelemetrylink(scope constructs.Construct, id *string, config *TelemetrylinkConfig) Telemetrylink {
 	_init_.Initialize()
 
@@ -570,7 +594,7 @@ func NewTelemetrylink(scope constructs.Construct, id *string, config *Telemetryl
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.123.0/docs/resources/telemetrylink stackit_telemetrylink} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/telemetrylink stackit_telemetrylink} Resource.
 func NewTelemetrylink_Override(t Telemetrylink, scope constructs.Construct, id *string, config *TelemetrylinkConfig) {
 	_init_.Initialize()
 
@@ -681,6 +705,17 @@ func (j *jsiiProxy_Telemetrylink)SetForEach(val cdktf.ITerraformIterator) {
 	_jsii_.Set(
 		j,
 		"forEach",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Telemetrylink)SetLabels(val *map[string]*string) {
+	if err := j.validateSetLabelsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"labels",
 		val,
 	)
 }
@@ -1148,6 +1183,14 @@ func (t *jsiiProxy_Telemetrylink) ResetEnabled() {
 	_jsii_.InvokeVoid(
 		t,
 		"resetEnabled",
+		nil, // no parameters
+	)
+}
+
+func (t *jsiiProxy_Telemetrylink) ResetLabels() {
+	_jsii_.InvokeVoid(
+		t,
+		"resetLabels",
 		nil, // no parameters
 	)
 }

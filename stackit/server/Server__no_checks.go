@@ -104,6 +104,10 @@ func (j *jsiiProxy_Server) validateSetAvailabilityZoneParameters(val *string) er
 	return nil
 }
 
+func (j *jsiiProxy_Server) validateSetConfigDriveParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_Server) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }

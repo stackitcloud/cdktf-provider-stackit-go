@@ -120,6 +120,10 @@ func (j *jsiiProxy_Telemetrylink) validateSetEnabledParameters(val interface{}) 
 	return nil
 }
 
+func (j *jsiiProxy_Telemetrylink) validateSetLabelsParameters(val *map[string]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_Telemetrylink) validateSetLifecycleParameters(val *cdktf.TerraformResourceLifecycle) error {
 	return nil
 }
