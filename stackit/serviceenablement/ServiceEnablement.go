@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/service_enablement stackit_service_enablement}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/service_enablement stackit_service_enablement}.
 type ServiceEnablement interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -364,7 +364,7 @@ func (j *jsiiProxy_ServiceEnablement) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/service_enablement stackit_service_enablement} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/service_enablement stackit_service_enablement} Resource.
 func NewServiceEnablement(scope constructs.Construct, id *string, config *ServiceEnablementConfig) ServiceEnablement {
 	_init_.Initialize()
 
@@ -382,7 +382,7 @@ func NewServiceEnablement(scope constructs.Construct, id *string, config *Servic
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/service_enablement stackit_service_enablement} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/service_enablement stackit_service_enablement} Resource.
 func NewServiceEnablement_Override(s ServiceEnablement, scope constructs.Construct, id *string, config *ServiceEnablementConfig) {
 	_init_.Initialize()
 

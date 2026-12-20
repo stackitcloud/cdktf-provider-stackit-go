@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/containerregistry_replication_adapters stackit_containerregistry_replication_adapters}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/containerregistry_replication_adapters stackit_containerregistry_replication_adapters}.
 type DataStackitContainerregistryReplicationAdapters interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -307,7 +307,7 @@ func (j *jsiiProxy_DataStackitContainerregistryReplicationAdapters) TerraformRes
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/containerregistry_replication_adapters stackit_containerregistry_replication_adapters} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/containerregistry_replication_adapters stackit_containerregistry_replication_adapters} Data Source.
 func NewDataStackitContainerregistryReplicationAdapters(scope constructs.Construct, id *string, config *DataStackitContainerregistryReplicationAdaptersConfig) DataStackitContainerregistryReplicationAdapters {
 	_init_.Initialize()
 
@@ -325,7 +325,7 @@ func NewDataStackitContainerregistryReplicationAdapters(scope constructs.Constru
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/containerregistry_replication_adapters stackit_containerregistry_replication_adapters} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/containerregistry_replication_adapters stackit_containerregistry_replication_adapters} Data Source.
 func NewDataStackitContainerregistryReplicationAdapters_Override(d DataStackitContainerregistryReplicationAdapters, scope constructs.Construct, id *string, config *DataStackitContainerregistryReplicationAdaptersConfig) {
 	_init_.Initialize()
 

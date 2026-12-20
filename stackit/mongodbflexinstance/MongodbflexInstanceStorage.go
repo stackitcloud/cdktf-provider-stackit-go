@@ -9,9 +9,9 @@ type MongodbflexInstanceStorage struct {
 	// stackit mongodbflex options --storages --flavor-id FLAVOR_ID
 	// ```
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/mongodbflex_instance#class MongodbflexInstance#class}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/mongodbflex_instance#class MongodbflexInstance#class}
 	Class *string `field:"required" json:"class" yaml:"class"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/mongodbflex_instance#size MongodbflexInstance#size}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/mongodbflex_instance#size MongodbflexInstance#size}.
 	Size *float64 `field:"required" json:"size" yaml:"size"`
 }
 

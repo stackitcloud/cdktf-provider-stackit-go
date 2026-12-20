@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/service_enablement stackit_service_enablement}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/service_enablement stackit_service_enablement}.
 type DataStackitServiceEnablement interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -330,7 +330,7 @@ func (j *jsiiProxy_DataStackitServiceEnablement) TerraformResourceType() *string
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/service_enablement stackit_service_enablement} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/service_enablement stackit_service_enablement} Data Source.
 func NewDataStackitServiceEnablement(scope constructs.Construct, id *string, config *DataStackitServiceEnablementConfig) DataStackitServiceEnablement {
 	_init_.Initialize()
 
@@ -348,7 +348,7 @@ func NewDataStackitServiceEnablement(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/service_enablement stackit_service_enablement} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/service_enablement stackit_service_enablement} Data Source.
 func NewDataStackitServiceEnablement_Override(d DataStackitServiceEnablement, scope constructs.Construct, id *string, config *DataStackitServiceEnablementConfig) {
 	_init_.Initialize()
 

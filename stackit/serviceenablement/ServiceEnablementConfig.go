@@ -21,15 +21,15 @@ type ServiceEnablementConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// STACKIT project ID.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/service_enablement#project_id ServiceEnablement#project_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/service_enablement#project_id ServiceEnablement#project_id}
 	ProjectId *string `field:"required" json:"projectId" yaml:"projectId"`
 	// The identifier of the STACKIT service. Possible values are: `cloud.stackit.ske`.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/service_enablement#service_id ServiceEnablement#service_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/service_enablement#service_id ServiceEnablement#service_id}
 	ServiceId *string `field:"required" json:"serviceId" yaml:"serviceId"`
 	// The resource region. If not defined, the provider region is used.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/service_enablement#region ServiceEnablement#region}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/service_enablement#region ServiceEnablement#region}
 	Region *string `field:"optional" json:"region" yaml:"region"`
 }
 

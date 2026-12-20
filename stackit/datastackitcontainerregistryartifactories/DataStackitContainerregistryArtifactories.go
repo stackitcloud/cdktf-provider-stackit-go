@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/containerregistry_artifactories stackit_containerregistry_artifactories}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/containerregistry_artifactories stackit_containerregistry_artifactories}.
 type DataStackitContainerregistryArtifactories interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -307,7 +307,7 @@ func (j *jsiiProxy_DataStackitContainerregistryArtifactories) TerraformResourceT
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/containerregistry_artifactories stackit_containerregistry_artifactories} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/containerregistry_artifactories stackit_containerregistry_artifactories} Data Source.
 func NewDataStackitContainerregistryArtifactories(scope constructs.Construct, id *string, config *DataStackitContainerregistryArtifactoriesConfig) DataStackitContainerregistryArtifactories {
 	_init_.Initialize()
 
@@ -325,7 +325,7 @@ func NewDataStackitContainerregistryArtifactories(scope constructs.Construct, id
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/containerregistry_artifactories stackit_containerregistry_artifactories} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/containerregistry_artifactories stackit_containerregistry_artifactories} Data Source.
 func NewDataStackitContainerregistryArtifactories_Override(d DataStackitContainerregistryArtifactories, scope constructs.Construct, id *string, config *DataStackitContainerregistryArtifactoriesConfig) {
 	_init_.Initialize()
 

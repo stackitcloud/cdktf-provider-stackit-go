@@ -21,19 +21,19 @@ type ContainerregistryArtifactoryConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// A user-chosen name to distinguish multiple STACKIT artifactories.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/containerregistry_artifactory#name ContainerregistryArtifactory#name}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/containerregistry_artifactory#name ContainerregistryArtifactory#name}
 	Name *string `field:"required" json:"name" yaml:"name"`
 	// STACKIT project ID to which the container registry artifactory is associated.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/containerregistry_artifactory#project_id ContainerregistryArtifactory#project_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/containerregistry_artifactory#project_id ContainerregistryArtifactory#project_id}
 	ProjectId *string `field:"required" json:"projectId" yaml:"projectId"`
 	// Proxy configuration if this artifactory is created as a proxy-cache for an upstream registry.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/containerregistry_artifactory#proxy ContainerregistryArtifactory#proxy}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/containerregistry_artifactory#proxy ContainerregistryArtifactory#proxy}
 	Proxy *ContainerregistryArtifactoryProxy `field:"optional" json:"proxy" yaml:"proxy"`
 	// STACKIT region where the container registry artifactory is located. If not defined, the provider default_region is used.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/containerregistry_artifactory#region ContainerregistryArtifactory#region}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/resources/containerregistry_artifactory#region ContainerregistryArtifactory#region}
 	Region *string `field:"optional" json:"region" yaml:"region"`
 }
 

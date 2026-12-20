@@ -21,11 +21,11 @@ type DataStackitContainerregistryReplicationAdaptersConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// STACKIT project ID to which the replication adapters are associated.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/containerregistry_replication_adapters#project_id DataStackitContainerregistryReplicationAdapters#project_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/containerregistry_replication_adapters#project_id DataStackitContainerregistryReplicationAdapters#project_id}
 	ProjectId *string `field:"required" json:"projectId" yaml:"projectId"`
 	// STACKIT region where the replication adapters are located. If not defined, the provider default_region is used.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/containerregistry_replication_adapters#region DataStackitContainerregistryReplicationAdapters#region}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/containerregistry_replication_adapters#region DataStackitContainerregistryReplicationAdapters#region}
 	Region *string `field:"optional" json:"region" yaml:"region"`
 }
 

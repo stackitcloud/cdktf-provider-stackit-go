@@ -21,11 +21,11 @@ type DataStackitContainerregistryArtifactoriesConfig struct {
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
 	// STACKIT project ID to which the container registry artifactories are associated.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/containerregistry_artifactories#project_id DataStackitContainerregistryArtifactories#project_id}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/containerregistry_artifactories#project_id DataStackitContainerregistryArtifactories#project_id}
 	ProjectId *string `field:"required" json:"projectId" yaml:"projectId"`
 	// STACKIT region where the container registry artifactories are located. If not defined, the provider default_region is used.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/containerregistry_artifactories#region DataStackitContainerregistryArtifactories#region}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.1/docs/data-sources/containerregistry_artifactories#region DataStackitContainerregistryArtifactories#region}
 	Region *string `field:"optional" json:"region" yaml:"region"`
 }
 
