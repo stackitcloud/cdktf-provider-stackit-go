@@ -128,6 +128,10 @@ func (j *jsiiProxy_SkeCluster) validateSetKubernetesVersionMinParameters(val *st
 	return nil
 }
 
+func (j *jsiiProxy_SkeCluster) validateSetLabelsParameters(val *map[string]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_SkeCluster) validateSetLifecycleParameters(val *cdktf.TerraformResourceLifecycle) error {
 	return nil
 }

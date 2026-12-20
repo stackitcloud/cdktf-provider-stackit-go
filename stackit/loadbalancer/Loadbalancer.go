@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/loadbalancer stackit_loadbalancer}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/loadbalancer stackit_loadbalancer}.
 type Loadbalancer interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -31,6 +31,7 @@ type Loadbalancer interface {
 	DisableSecurityGroupAssignment() interface{}
 	SetDisableSecurityGroupAssignment(val interface{})
 	DisableSecurityGroupAssignmentInput() interface{}
+	Errors() LoadbalancerErrorsList
 	ExternalAddress() *string
 	SetExternalAddress(val *string)
 	ExternalAddressInput() *string
@@ -43,6 +44,9 @@ type Loadbalancer interface {
 	// Experimental.
 	FriendlyUniqueId() *string
 	Id() *string
+	Labels() *map[string]*string
+	SetLabels(val *map[string]*string)
+	LabelsInput() *map[string]*string
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -80,6 +84,7 @@ type Loadbalancer interface {
 	SetRegion(val *string)
 	RegionInput() *string
 	SecurityGroupId() *string
+	Status() *string
 	TargetPools() LoadbalancerTargetPoolsList
 	TargetPoolsInput() interface{}
 	// Experimental.
@@ -138,6 +143,7 @@ type Loadbalancer interface {
 	PutTargetPools(value interface{})
 	ResetDisableSecurityGroupAssignment()
 	ResetExternalAddress()
+	ResetLabels()
 	ResetOptions()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -232,6 +238,16 @@ func (j *jsiiProxy_Loadbalancer) DisableSecurityGroupAssignmentInput() interface
 	return returns
 }
 
+func (j *jsiiProxy_Loadbalancer) Errors() LoadbalancerErrorsList {
+	var returns LoadbalancerErrorsList
+	_jsii_.Get(
+		j,
+		"errors",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_Loadbalancer) ExternalAddress() *string {
 	var returns *string
 	_jsii_.Get(
@@ -287,6 +303,26 @@ func (j *jsiiProxy_Loadbalancer) Id() *string {
 	_jsii_.Get(
 		j,
 		"id",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Loadbalancer) Labels() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Loadbalancer) LabelsInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labelsInput",
 		&returns,
 	)
 	return returns
@@ -512,6 +548,16 @@ func (j *jsiiProxy_Loadbalancer) SecurityGroupId() *string {
 	return returns
 }
 
+func (j *jsiiProxy_Loadbalancer) Status() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"status",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_Loadbalancer) TargetPools() LoadbalancerTargetPoolsList {
 	var returns LoadbalancerTargetPoolsList
 	_jsii_.Get(
@@ -573,7 +619,7 @@ func (j *jsiiProxy_Loadbalancer) Version() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/loadbalancer stackit_loadbalancer} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/loadbalancer stackit_loadbalancer} Resource.
 func NewLoadbalancer(scope constructs.Construct, id *string, config *LoadbalancerConfig) Loadbalancer {
 	_init_.Initialize()
 
@@ -591,7 +637,7 @@ func NewLoadbalancer(scope constructs.Construct, id *string, config *Loadbalance
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/loadbalancer stackit_loadbalancer} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/loadbalancer stackit_loadbalancer} Resource.
 func NewLoadbalancer_Override(l Loadbalancer, scope constructs.Construct, id *string, config *LoadbalancerConfig) {
 	_init_.Initialize()
 
@@ -658,6 +704,17 @@ func (j *jsiiProxy_Loadbalancer)SetForEach(val cdktf.ITerraformIterator) {
 	_jsii_.Set(
 		j,
 		"forEach",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Loadbalancer)SetLabels(val *map[string]*string) {
+	if err := j.validateSetLabelsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"labels",
 		val,
 	)
 }
@@ -1145,6 +1202,14 @@ func (l *jsiiProxy_Loadbalancer) ResetExternalAddress() {
 	_jsii_.InvokeVoid(
 		l,
 		"resetExternalAddress",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_Loadbalancer) ResetLabels() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetLabels",
 		nil, // no parameters
 	)
 }

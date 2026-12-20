@@ -1,0 +1,6 @@
+package datastackitcontainerregistryreplicationadapters
+
+
+type DataStackitContainerregistryReplicationAdaptersResults struct {
+}
+

@@ -358,6 +358,14 @@ func (j *jsiiProxy_LogsAccessToken) validateSetInstanceIdParameters(val *string)
 	return nil
 }
 
+func (j *jsiiProxy_LogsAccessToken) validateSetLabelsParameters(val *map[string]*string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_LogsAccessToken) validateSetLifecycleParameters(val *cdktf.TerraformResourceLifecycle) error {
 	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 		return err

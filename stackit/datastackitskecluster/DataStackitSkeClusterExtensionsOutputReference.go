@@ -12,7 +12,6 @@ type DataStackitSkeClusterExtensionsOutputReference interface {
 	cdktf.ComplexObject
 	Acl() DataStackitSkeClusterExtensionsAclOutputReference
 	ApplicationLoadBalancer() DataStackitSkeClusterExtensionsApplicationLoadBalancerOutputReference
-	Argus() DataStackitSkeClusterExtensionsArgusOutputReference
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -96,16 +95,6 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsOutputReference) ApplicationLo
 	_jsii_.Get(
 		j,
 		"applicationLoadBalancer",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsOutputReference) Argus() DataStackitSkeClusterExtensionsArgusOutputReference {
-	var returns DataStackitSkeClusterExtensionsArgusOutputReference
-	_jsii_.Get(
-		j,
-		"argus",
 		&returns,
 	)
 	return returns

@@ -1,16 +1,15 @@
-package datastackitskecluster
+package datastackitloadbalancer
 
 import (
 	_init_ "github.com/stackitcloud/cdktf-provider-stackit-go/stackit/jsii"
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
 
-	"github.com/stackitcloud/cdktf-provider-stackit-go/stackit/datastackitskecluster/internal"
+	"github.com/stackitcloud/cdktf-provider-stackit-go/stackit/datastackitloadbalancer/internal"
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-type DataStackitSkeClusterExtensionsArgusOutputReference interface {
+type DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference interface {
 	cdktf.ComplexObject
-	ArgusInstanceId() *string
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -26,11 +25,13 @@ type DataStackitSkeClusterExtensionsArgusOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	CustomCa() *string
 	Enabled() cdktf.IResolvable
 	// Experimental.
 	Fqn() *string
-	InternalValue() *DataStackitSkeClusterExtensionsArgus
-	SetInternalValue(val *DataStackitSkeClusterExtensionsArgus)
+	InternalValue() *DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTls
+	SetInternalValue(val *DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTls)
+	SkipCertificateValidation() cdktf.IResolvable
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -73,22 +74,12 @@ type DataStackitSkeClusterExtensionsArgusOutputReference interface {
 	ToString() *string
 }
 
-// The jsii proxy struct for DataStackitSkeClusterExtensionsArgusOutputReference
-type jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference struct {
+// The jsii proxy struct for DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference
+type jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference struct {
 	internal.Type__cdktfComplexObject
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) ArgusInstanceId() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"argusInstanceId",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) ComplexObjectIndex() interface{} {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) ComplexObjectIndex() interface{} {
 	var returns interface{}
 	_jsii_.Get(
 		j,
@@ -98,7 +89,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) ComplexO
 	return returns
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) ComplexObjectIsFromSet() *bool {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) ComplexObjectIsFromSet() *bool {
 	var returns *bool
 	_jsii_.Get(
 		j,
@@ -108,7 +99,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) ComplexO
 	return returns
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) CreationStack() *[]*string {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) CreationStack() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
 		j,
@@ -118,7 +109,17 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Creation
 	return returns
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Enabled() cdktf.IResolvable {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) CustomCa() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"customCa",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) Enabled() cdktf.IResolvable {
 	var returns cdktf.IResolvable
 	_jsii_.Get(
 		j,
@@ -128,7 +129,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Enabled(
 	return returns
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Fqn() *string {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
@@ -138,8 +139,8 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Fqn() *s
 	return returns
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) InternalValue() *DataStackitSkeClusterExtensionsArgus {
-	var returns *DataStackitSkeClusterExtensionsArgus
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) InternalValue() *DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTls {
+	var returns *DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTls
 	_jsii_.Get(
 		j,
 		"internalValue",
@@ -148,7 +149,17 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Internal
 	return returns
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) TerraformAttribute() *string {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) SkipCertificateValidation() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"skipCertificateValidation",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) TerraformAttribute() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
@@ -158,7 +169,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Terrafor
 	return returns
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) TerraformResource() cdktf.IInterpolatingParent {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) TerraformResource() cdktf.IInterpolatingParent {
 	var returns cdktf.IInterpolatingParent
 	_jsii_.Get(
 		j,
@@ -169,16 +180,16 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Terrafor
 }
 
 
-func NewDataStackitSkeClusterExtensionsArgusOutputReference(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) DataStackitSkeClusterExtensionsArgusOutputReference {
+func NewDataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference {
 	_init_.Initialize()
 
-	if err := validateNewDataStackitSkeClusterExtensionsArgusOutputReferenceParameters(terraformResource, terraformAttribute); err != nil {
+	if err := validateNewDataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReferenceParameters(terraformResource, terraformAttribute); err != nil {
 		panic(err)
 	}
-	j := jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference{}
+	j := jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference{}
 
 	_jsii_.Create(
-		"stackit.dataStackitSkeCluster.DataStackitSkeClusterExtensionsArgusOutputReference",
+		"stackit.dataStackitLoadbalancer.DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference",
 		[]interface{}{terraformResource, terraformAttribute},
 		&j,
 	)
@@ -186,17 +197,17 @@ func NewDataStackitSkeClusterExtensionsArgusOutputReference(terraformResource cd
 	return &j
 }
 
-func NewDataStackitSkeClusterExtensionsArgusOutputReference_Override(d DataStackitSkeClusterExtensionsArgusOutputReference, terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) {
+func NewDataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference_Override(d DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference, terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) {
 	_init_.Initialize()
 
 	_jsii_.Create(
-		"stackit.dataStackitSkeCluster.DataStackitSkeClusterExtensionsArgusOutputReference",
+		"stackit.dataStackitLoadbalancer.DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference",
 		[]interface{}{terraformResource, terraformAttribute},
 		d,
 	)
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference)SetComplexObjectIndex(val interface{}) {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference)SetComplexObjectIndex(val interface{}) {
 	if err := j.validateSetComplexObjectIndexParameters(val); err != nil {
 		panic(err)
 	}
@@ -207,7 +218,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference)SetComple
 	)
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference)SetComplexObjectIsFromSet(val *bool) {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference)SetComplexObjectIsFromSet(val *bool) {
 	if err := j.validateSetComplexObjectIsFromSetParameters(val); err != nil {
 		panic(err)
 	}
@@ -218,7 +229,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference)SetComple
 	)
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference)SetInternalValue(val *DataStackitSkeClusterExtensionsArgus) {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference)SetInternalValue(val *DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTls) {
 	if err := j.validateSetInternalValueParameters(val); err != nil {
 		panic(err)
 	}
@@ -229,7 +240,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference)SetIntern
 	)
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference)SetTerraformAttribute(val *string) {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference)SetTerraformAttribute(val *string) {
 	if err := j.validateSetTerraformAttributeParameters(val); err != nil {
 		panic(err)
 	}
@@ -240,7 +251,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference)SetTerraf
 	)
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference)SetTerraformResource(val cdktf.IInterpolatingParent) {
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference)SetTerraformResource(val cdktf.IInterpolatingParent) {
 	if err := j.validateSetTerraformResourceParameters(val); err != nil {
 		panic(err)
 	}
@@ -251,7 +262,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference)SetTerraf
 	)
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) ComputeFqn() *string {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) ComputeFqn() *string {
 	var returns *string
 
 	_jsii_.Invoke(
@@ -264,7 +275,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) ComputeF
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{} {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{} {
 	if err := d.validateGetAnyMapAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
 	}
@@ -280,7 +291,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetAnyMa
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetBooleanAttribute(terraformAttribute *string) cdktf.IResolvable {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) GetBooleanAttribute(terraformAttribute *string) cdktf.IResolvable {
 	if err := d.validateGetBooleanAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
 	}
@@ -296,7 +307,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetBoole
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool {
 	if err := d.validateGetBooleanMapAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
 	}
@@ -312,7 +323,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetBoole
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetListAttribute(terraformAttribute *string) *[]*string {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) GetListAttribute(terraformAttribute *string) *[]*string {
 	if err := d.validateGetListAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
 	}
@@ -328,7 +339,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetListA
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetNumberAttribute(terraformAttribute *string) *float64 {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) GetNumberAttribute(terraformAttribute *string) *float64 {
 	if err := d.validateGetNumberAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
 	}
@@ -344,7 +355,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetNumbe
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetNumberListAttribute(terraformAttribute *string) *[]*float64 {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) GetNumberListAttribute(terraformAttribute *string) *[]*float64 {
 	if err := d.validateGetNumberListAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
 	}
@@ -360,7 +371,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetNumbe
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetNumberMapAttribute(terraformAttribute *string) *map[string]*float64 {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) GetNumberMapAttribute(terraformAttribute *string) *map[string]*float64 {
 	if err := d.validateGetNumberMapAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
 	}
@@ -376,7 +387,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetNumbe
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetStringAttribute(terraformAttribute *string) *string {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) GetStringAttribute(terraformAttribute *string) *string {
 	if err := d.validateGetStringAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
 	}
@@ -392,7 +403,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetStrin
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetStringMapAttribute(terraformAttribute *string) *map[string]*string {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) GetStringMapAttribute(terraformAttribute *string) *map[string]*string {
 	if err := d.validateGetStringMapAttributeParameters(terraformAttribute); err != nil {
 		panic(err)
 	}
@@ -408,7 +419,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) GetStrin
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) InterpolationAsList() cdktf.IResolvable {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) InterpolationAsList() cdktf.IResolvable {
 	var returns cdktf.IResolvable
 
 	_jsii_.Invoke(
@@ -421,7 +432,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Interpol
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) InterpolationForAttribute(property *string) cdktf.IResolvable {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) InterpolationForAttribute(property *string) cdktf.IResolvable {
 	if err := d.validateInterpolationForAttributeParameters(property); err != nil {
 		panic(err)
 	}
@@ -437,7 +448,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Interpol
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) Resolve(_context cdktf.IResolveContext) interface{} {
 	if err := d.validateResolveParameters(_context); err != nil {
 		panic(err)
 	}
@@ -453,7 +464,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) Resolve(
 	return returns
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) ToString() *string {
+func (d *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksTlsOutputReference) ToString() *string {
 	var returns *string
 
 	_jsii_.Invoke(

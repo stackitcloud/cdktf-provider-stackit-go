@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/loadbalancer stackit_loadbalancer}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/loadbalancer stackit_loadbalancer}.
 type DataStackitLoadbalancer interface {
 	cdktf.TerraformDataSource
 	// Experimental.
@@ -25,6 +25,7 @@ type DataStackitLoadbalancer interface {
 	// Experimental.
 	SetDependsOn(val *[]*string)
 	DisableSecurityGroupAssignment() cdktf.IResolvable
+	Errors() DataStackitLoadbalancerErrorsList
 	ExternalAddress() *string
 	// Experimental.
 	ForEach() cdktf.ITerraformIterator
@@ -35,6 +36,7 @@ type DataStackitLoadbalancer interface {
 	// Experimental.
 	FriendlyUniqueId() *string
 	Id() *string
+	Labels() cdktf.StringMap
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -63,6 +65,7 @@ type DataStackitLoadbalancer interface {
 	SetRegion(val *string)
 	RegionInput() *string
 	SecurityGroupId() *string
+	Status() *string
 	TargetPools() DataStackitLoadbalancerTargetPoolsList
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktf.TerraformProviderGeneratorMetadata
@@ -169,6 +172,16 @@ func (j *jsiiProxy_DataStackitLoadbalancer) DisableSecurityGroupAssignment() cdk
 	return returns
 }
 
+func (j *jsiiProxy_DataStackitLoadbalancer) Errors() DataStackitLoadbalancerErrorsList {
+	var returns DataStackitLoadbalancerErrorsList
+	_jsii_.Get(
+		j,
+		"errors",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataStackitLoadbalancer) ExternalAddress() *string {
 	var returns *string
 	_jsii_.Get(
@@ -214,6 +227,16 @@ func (j *jsiiProxy_DataStackitLoadbalancer) Id() *string {
 	_jsii_.Get(
 		j,
 		"id",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataStackitLoadbalancer) Labels() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"labels",
 		&returns,
 	)
 	return returns
@@ -389,6 +412,16 @@ func (j *jsiiProxy_DataStackitLoadbalancer) SecurityGroupId() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataStackitLoadbalancer) Status() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"status",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataStackitLoadbalancer) TargetPools() DataStackitLoadbalancerTargetPoolsList {
 	var returns DataStackitLoadbalancerTargetPoolsList
 	_jsii_.Get(
@@ -440,7 +473,7 @@ func (j *jsiiProxy_DataStackitLoadbalancer) Version() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/loadbalancer stackit_loadbalancer} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/loadbalancer stackit_loadbalancer} Data Source.
 func NewDataStackitLoadbalancer(scope constructs.Construct, id *string, config *DataStackitLoadbalancerConfig) DataStackitLoadbalancer {
 	_init_.Initialize()
 
@@ -458,7 +491,7 @@ func NewDataStackitLoadbalancer(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/loadbalancer stackit_loadbalancer} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/loadbalancer stackit_loadbalancer} Data Source.
 func NewDataStackitLoadbalancer_Override(d DataStackitLoadbalancer, scope constructs.Construct, id *string, config *DataStackitLoadbalancerConfig) {
 	_init_.Initialize()
 

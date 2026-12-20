@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/ske_cluster stackit_ske_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/ske_cluster stackit_ske_cluster}.
 type SkeCluster interface {
 	cdktf.TerraformResource
 	Access() SkeClusterAccessOutputReference
@@ -50,6 +50,9 @@ type SkeCluster interface {
 	SetKubernetesVersionMin(val *string)
 	KubernetesVersionMinInput() *string
 	KubernetesVersionUsed() *string
+	Labels() *map[string]*string
+	SetLabels(val *map[string]*string)
+	LabelsInput() *map[string]*string
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -144,6 +147,7 @@ type SkeCluster interface {
 	ResetExtensions()
 	ResetHibernations()
 	ResetKubernetesVersionMin()
+	ResetLabels()
 	ResetMaintenance()
 	ResetNetwork()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -378,6 +382,26 @@ func (j *jsiiProxy_SkeCluster) KubernetesVersionUsed() *string {
 	return returns
 }
 
+func (j *jsiiProxy_SkeCluster) Labels() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SkeCluster) LabelsInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labelsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_SkeCluster) Lifecycle() *cdktf.TerraformResourceLifecycle {
 	var returns *cdktf.TerraformResourceLifecycle
 	_jsii_.Get(
@@ -599,7 +623,7 @@ func (j *jsiiProxy_SkeCluster) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/ske_cluster stackit_ske_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/ske_cluster stackit_ske_cluster} Resource.
 func NewSkeCluster(scope constructs.Construct, id *string, config *SkeClusterConfig) SkeCluster {
 	_init_.Initialize()
 
@@ -617,7 +641,7 @@ func NewSkeCluster(scope constructs.Construct, id *string, config *SkeClusterCon
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/ske_cluster stackit_ske_cluster} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/ske_cluster stackit_ske_cluster} Resource.
 func NewSkeCluster_Override(s SkeCluster, scope constructs.Construct, id *string, config *SkeClusterConfig) {
 	_init_.Initialize()
 
@@ -673,6 +697,17 @@ func (j *jsiiProxy_SkeCluster)SetKubernetesVersionMin(val *string) {
 	_jsii_.Set(
 		j,
 		"kubernetesVersionMin",
+		val,
+	)
+}
+
+func (j *jsiiProxy_SkeCluster)SetLabels(val *map[string]*string) {
+	if err := j.validateSetLabelsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"labels",
 		val,
 	)
 }
@@ -1206,6 +1241,14 @@ func (s *jsiiProxy_SkeCluster) ResetKubernetesVersionMin() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetKubernetesVersionMin",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SkeCluster) ResetLabels() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetLabels",
 		nil, // no parameters
 	)
 }

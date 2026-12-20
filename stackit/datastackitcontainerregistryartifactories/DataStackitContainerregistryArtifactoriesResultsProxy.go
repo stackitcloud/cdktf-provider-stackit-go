@@ -1,0 +1,6 @@
+package datastackitcontainerregistryartifactories
+
+
+type DataStackitContainerregistryArtifactoriesResultsProxy struct {
+}
+

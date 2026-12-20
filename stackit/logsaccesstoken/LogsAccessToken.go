@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/logs_access_token stackit_logs_access_token}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/logs_access_token stackit_logs_access_token}.
 type LogsAccessToken interface {
 	cdktf.TerraformResource
 	AccessToken() *string
@@ -50,6 +50,9 @@ type LogsAccessToken interface {
 	InstanceId() *string
 	SetInstanceId(val *string)
 	InstanceIdInput() *string
+	Labels() *map[string]*string
+	SetLabels(val *map[string]*string)
+	LabelsInput() *map[string]*string
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -133,6 +136,7 @@ type LogsAccessToken interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	ResetDescription()
+	ResetLabels()
 	ResetLifetime()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
@@ -347,6 +351,26 @@ func (j *jsiiProxy_LogsAccessToken) InstanceIdInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_LogsAccessToken) Labels() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LogsAccessToken) LabelsInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labelsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_LogsAccessToken) Lifecycle() *cdktf.TerraformResourceLifecycle {
 	var returns *cdktf.TerraformResourceLifecycle
 	_jsii_.Get(
@@ -548,7 +572,7 @@ func (j *jsiiProxy_LogsAccessToken) ValidUntil() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/logs_access_token stackit_logs_access_token} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/logs_access_token stackit_logs_access_token} Resource.
 func NewLogsAccessToken(scope constructs.Construct, id *string, config *LogsAccessTokenConfig) LogsAccessToken {
 	_init_.Initialize()
 
@@ -566,7 +590,7 @@ func NewLogsAccessToken(scope constructs.Construct, id *string, config *LogsAcce
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/logs_access_token stackit_logs_access_token} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/logs_access_token stackit_logs_access_token} Resource.
 func NewLogsAccessToken_Override(l LogsAccessToken, scope constructs.Construct, id *string, config *LogsAccessTokenConfig) {
 	_init_.Initialize()
 
@@ -644,6 +668,17 @@ func (j *jsiiProxy_LogsAccessToken)SetInstanceId(val *string) {
 	_jsii_.Set(
 		j,
 		"instanceId",
+		val,
+	)
+}
+
+func (j *jsiiProxy_LogsAccessToken)SetLabels(val *map[string]*string) {
+	if err := j.validateSetLabelsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"labels",
 		val,
 	)
 }
@@ -1090,6 +1125,14 @@ func (l *jsiiProxy_LogsAccessToken) ResetDescription() {
 	_jsii_.InvokeVoid(
 		l,
 		"resetDescription",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_LogsAccessToken) ResetLabels() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetLabels",
 		nil, // no parameters
 	)
 }

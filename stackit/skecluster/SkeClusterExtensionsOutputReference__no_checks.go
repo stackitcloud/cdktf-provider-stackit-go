@@ -52,10 +52,6 @@ func (s *jsiiProxy_SkeClusterExtensionsOutputReference) validatePutApplicationLo
 	return nil
 }
 
-func (s *jsiiProxy_SkeClusterExtensionsOutputReference) validatePutArgusParameters(value *SkeClusterExtensionsArgus) error {
-	return nil
-}
-
 func (s *jsiiProxy_SkeClusterExtensionsOutputReference) validatePutDnsParameters(value *SkeClusterExtensionsDns) error {
 	return nil
 }

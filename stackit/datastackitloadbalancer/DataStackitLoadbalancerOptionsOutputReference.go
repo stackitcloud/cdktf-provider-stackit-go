@@ -10,6 +10,7 @@ import (
 
 type DataStackitLoadbalancerOptionsOutputReference interface {
 	cdktf.ComplexObject
+	AccessLogs() cdktf.IResolvable
 	Acl() *[]*string
 	// the index of the complex object in a list.
 	// Experimental.
@@ -26,6 +27,7 @@ type DataStackitLoadbalancerOptionsOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	EphemeralAddress() cdktf.IResolvable
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DataStackitLoadbalancerOptions
@@ -79,6 +81,16 @@ type jsiiProxy_DataStackitLoadbalancerOptionsOutputReference struct {
 	internal.Type__cdktfComplexObject
 }
 
+func (j *jsiiProxy_DataStackitLoadbalancerOptionsOutputReference) AccessLogs() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"accessLogs",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataStackitLoadbalancerOptionsOutputReference) Acl() *[]*string {
 	var returns *[]*string
 	_jsii_.Get(
@@ -114,6 +126,16 @@ func (j *jsiiProxy_DataStackitLoadbalancerOptionsOutputReference) CreationStack(
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataStackitLoadbalancerOptionsOutputReference) EphemeralAddress() cdktf.IResolvable {
+	var returns cdktf.IResolvable
+	_jsii_.Get(
+		j,
+		"ephemeralAddress",
 		&returns,
 	)
 	return returns

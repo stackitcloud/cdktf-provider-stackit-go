@@ -52,6 +52,10 @@ func (l *jsiiProxy_LoadbalancerOptionsOutputReference) validateResolveParameters
 	return nil
 }
 
+func (j *jsiiProxy_LoadbalancerOptionsOutputReference) validateSetAccessLogsParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_LoadbalancerOptionsOutputReference) validateSetAclParameters(val *[]*string) error {
 	return nil
 }
@@ -61,6 +65,10 @@ func (j *jsiiProxy_LoadbalancerOptionsOutputReference) validateSetComplexObjectI
 }
 
 func (j *jsiiProxy_LoadbalancerOptionsOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_LoadbalancerOptionsOutputReference) validateSetEphemeralAddressParameters(val interface{}) error {
 	return nil
 }
 

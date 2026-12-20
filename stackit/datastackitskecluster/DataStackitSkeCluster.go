@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/ske_cluster stackit_ske_cluster}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/ske_cluster stackit_ske_cluster}.
 type DataStackitSkeCluster interface {
 	cdktf.TerraformDataSource
 	Access() DataStackitSkeClusterAccessOutputReference
@@ -40,6 +40,7 @@ type DataStackitSkeCluster interface {
 	Id() *string
 	KubernetesVersionMin() *string
 	KubernetesVersionUsed() *string
+	Labels() cdktf.StringMap
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -270,6 +271,16 @@ func (j *jsiiProxy_DataStackitSkeCluster) KubernetesVersionUsed() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataStackitSkeCluster) Labels() cdktf.StringMap {
+	var returns cdktf.StringMap
+	_jsii_.Get(
+		j,
+		"labels",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataStackitSkeCluster) Lifecycle() *cdktf.TerraformResourceLifecycle {
 	var returns *cdktf.TerraformResourceLifecycle
 	_jsii_.Get(
@@ -451,7 +462,7 @@ func (j *jsiiProxy_DataStackitSkeCluster) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/ske_cluster stackit_ske_cluster} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/ske_cluster stackit_ske_cluster} Data Source.
 func NewDataStackitSkeCluster(scope constructs.Construct, id *string, config *DataStackitSkeClusterConfig) DataStackitSkeCluster {
 	_init_.Initialize()
 
@@ -469,7 +480,7 @@ func NewDataStackitSkeCluster(scope constructs.Construct, id *string, config *Da
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/data-sources/ske_cluster stackit_ske_cluster} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/data-sources/ske_cluster stackit_ske_cluster} Data Source.
 func NewDataStackitSkeCluster_Override(d DataStackitSkeCluster, scope constructs.Construct, id *string, config *DataStackitSkeClusterConfig) {
 	_init_.Initialize()
 

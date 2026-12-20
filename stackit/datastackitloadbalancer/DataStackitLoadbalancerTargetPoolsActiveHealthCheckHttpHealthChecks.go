@@ -1,0 +1,6 @@
+package datastackitloadbalancer
+
+
+type DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecks struct {
+}
+

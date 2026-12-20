@@ -10,6 +10,9 @@ import (
 
 type LoadbalancerOptionsOutputReference interface {
 	cdktf.ComplexObject
+	AccessLogs() interface{}
+	SetAccessLogs(val interface{})
+	AccessLogsInput() interface{}
 	Acl() *[]*string
 	SetAcl(val *[]*string)
 	AclInput() *[]*string
@@ -28,6 +31,9 @@ type LoadbalancerOptionsOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	EphemeralAddress() interface{}
+	SetEphemeralAddress(val interface{})
+	EphemeralAddressInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
@@ -70,7 +76,9 @@ type LoadbalancerOptionsOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutObservability(value *LoadbalancerOptionsObservability)
+	ResetAccessLogs()
 	ResetAcl()
+	ResetEphemeralAddress()
 	ResetObservability()
 	ResetPrivateNetworkOnly()
 	// Produce the Token's value at resolution time.
@@ -86,6 +94,26 @@ type LoadbalancerOptionsOutputReference interface {
 // The jsii proxy struct for LoadbalancerOptionsOutputReference
 type jsiiProxy_LoadbalancerOptionsOutputReference struct {
 	internal.Type__cdktfComplexObject
+}
+
+func (j *jsiiProxy_LoadbalancerOptionsOutputReference) AccessLogs() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"accessLogs",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LoadbalancerOptionsOutputReference) AccessLogsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"accessLogsInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_LoadbalancerOptionsOutputReference) Acl() *[]*string {
@@ -133,6 +161,26 @@ func (j *jsiiProxy_LoadbalancerOptionsOutputReference) CreationStack() *[]*strin
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LoadbalancerOptionsOutputReference) EphemeralAddress() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ephemeralAddress",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LoadbalancerOptionsOutputReference) EphemeralAddressInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ephemeralAddressInput",
 		&returns,
 	)
 	return returns
@@ -246,6 +294,17 @@ func NewLoadbalancerOptionsOutputReference_Override(l LoadbalancerOptionsOutputR
 	)
 }
 
+func (j *jsiiProxy_LoadbalancerOptionsOutputReference)SetAccessLogs(val interface{}) {
+	if err := j.validateSetAccessLogsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"accessLogs",
+		val,
+	)
+}
+
 func (j *jsiiProxy_LoadbalancerOptionsOutputReference)SetAcl(val *[]*string) {
 	if err := j.validateSetAclParameters(val); err != nil {
 		panic(err)
@@ -275,6 +334,17 @@ func (j *jsiiProxy_LoadbalancerOptionsOutputReference)SetComplexObjectIsFromSet(
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_LoadbalancerOptionsOutputReference)SetEphemeralAddress(val interface{}) {
+	if err := j.validateSetEphemeralAddressParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ephemeralAddress",
 		val,
 	)
 }
@@ -520,10 +590,26 @@ func (l *jsiiProxy_LoadbalancerOptionsOutputReference) PutObservability(value *L
 	)
 }
 
+func (l *jsiiProxy_LoadbalancerOptionsOutputReference) ResetAccessLogs() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetAccessLogs",
+		nil, // no parameters
+	)
+}
+
 func (l *jsiiProxy_LoadbalancerOptionsOutputReference) ResetAcl() {
 	_jsii_.InvokeVoid(
 		l,
 		"resetAcl",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_LoadbalancerOptionsOutputReference) ResetEphemeralAddress() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetEphemeralAddress",
 		nil, // no parameters
 	)
 }

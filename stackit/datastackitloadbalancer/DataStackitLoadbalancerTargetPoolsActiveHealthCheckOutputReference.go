@@ -10,6 +10,7 @@ import (
 
 type DataStackitLoadbalancerTargetPoolsActiveHealthCheckOutputReference interface {
 	cdktf.ComplexObject
+	AltPort() *float64
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -28,6 +29,7 @@ type DataStackitLoadbalancerTargetPoolsActiveHealthCheckOutputReference interfac
 	// Experimental.
 	Fqn() *string
 	HealthyThreshold() *float64
+	HttpHealthChecks() DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksOutputReference
 	InternalValue() *DataStackitLoadbalancerTargetPoolsActiveHealthCheck
 	SetInternalValue(val *DataStackitLoadbalancerTargetPoolsActiveHealthCheck)
 	Interval() *string
@@ -81,6 +83,16 @@ type jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckOutputReferenc
 	internal.Type__cdktfComplexObject
 }
 
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckOutputReference) AltPort() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"altPort",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckOutputReference) ComplexObjectIndex() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -126,6 +138,16 @@ func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckOutputRefe
 	_jsii_.Get(
 		j,
 		"healthyThreshold",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataStackitLoadbalancerTargetPoolsActiveHealthCheckOutputReference) HttpHealthChecks() DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksOutputReference {
+	var returns DataStackitLoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksOutputReference
+	_jsii_.Get(
+		j,
+		"httpHealthChecks",
 		&returns,
 	)
 	return returns

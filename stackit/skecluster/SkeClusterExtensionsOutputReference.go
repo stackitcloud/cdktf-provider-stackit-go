@@ -14,8 +14,6 @@ type SkeClusterExtensionsOutputReference interface {
 	AclInput() interface{}
 	ApplicationLoadBalancer() SkeClusterExtensionsApplicationLoadBalancerOutputReference
 	ApplicationLoadBalancerInput() interface{}
-	Argus() SkeClusterExtensionsArgusOutputReference
-	ArgusInput() interface{}
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -73,12 +71,10 @@ type SkeClusterExtensionsOutputReference interface {
 	InterpolationForAttribute(property *string) cdktf.IResolvable
 	PutAcl(value *SkeClusterExtensionsAcl)
 	PutApplicationLoadBalancer(value *SkeClusterExtensionsApplicationLoadBalancer)
-	PutArgus(value *SkeClusterExtensionsArgus)
 	PutDns(value *SkeClusterExtensionsDns)
 	PutObservability(value *SkeClusterExtensionsObservability)
 	ResetAcl()
 	ResetApplicationLoadBalancer()
-	ResetArgus()
 	ResetDns()
 	ResetObservability()
 	// Produce the Token's value at resolution time.
@@ -131,26 +127,6 @@ func (j *jsiiProxy_SkeClusterExtensionsOutputReference) ApplicationLoadBalancerI
 	_jsii_.Get(
 		j,
 		"applicationLoadBalancerInput",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_SkeClusterExtensionsOutputReference) Argus() SkeClusterExtensionsArgusOutputReference {
-	var returns SkeClusterExtensionsArgusOutputReference
-	_jsii_.Get(
-		j,
-		"argus",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_SkeClusterExtensionsOutputReference) ArgusInput() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"argusInput",
 		&returns,
 	)
 	return returns
@@ -557,17 +533,6 @@ func (s *jsiiProxy_SkeClusterExtensionsOutputReference) PutApplicationLoadBalanc
 	)
 }
 
-func (s *jsiiProxy_SkeClusterExtensionsOutputReference) PutArgus(value *SkeClusterExtensionsArgus) {
-	if err := s.validatePutArgusParameters(value); err != nil {
-		panic(err)
-	}
-	_jsii_.InvokeVoid(
-		s,
-		"putArgus",
-		[]interface{}{value},
-	)
-}
-
 func (s *jsiiProxy_SkeClusterExtensionsOutputReference) PutDns(value *SkeClusterExtensionsDns) {
 	if err := s.validatePutDnsParameters(value); err != nil {
 		panic(err)
@@ -602,14 +567,6 @@ func (s *jsiiProxy_SkeClusterExtensionsOutputReference) ResetApplicationLoadBala
 	_jsii_.InvokeVoid(
 		s,
 		"resetApplicationLoadBalancer",
-		nil, // no parameters
-	)
-}
-
-func (s *jsiiProxy_SkeClusterExtensionsOutputReference) ResetArgus() {
-	_jsii_.InvokeVoid(
-		s,
-		"resetArgus",
 		nil, // no parameters
 	)
 }

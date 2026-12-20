@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs stackit}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs stackit}.
 type StackitProvider interface {
 	cdktf.TerraformProvider
 	AlbCertificatesCustomEndpoint() *string
@@ -37,6 +37,9 @@ type StackitProvider interface {
 	CdnCustomEndpointInput() *string
 	// Experimental.
 	ConstructNodeMetadata() *map[string]interface{}
+	ContainerRegistryCustomEndpoint() *string
+	SetContainerRegistryCustomEndpoint(val *string)
+	ContainerRegistryCustomEndpointInput() *string
 	CredentialsPath() *string
 	SetCredentialsPath(val *string)
 	CredentialsPathInput() *string
@@ -134,6 +137,9 @@ type StackitProvider interface {
 	ResourcemanagerCustomEndpoint() *string
 	SetResourcemanagerCustomEndpoint(val *string)
 	ResourcemanagerCustomEndpointInput() *string
+	RunCommandCustomEndpoint() *string
+	SetRunCommandCustomEndpoint(val *string)
+	RunCommandCustomEndpointInput() *string
 	ScfCustomEndpoint() *string
 	SetScfCustomEndpoint(val *string)
 	ScfCustomEndpointInput() *string
@@ -218,6 +224,7 @@ type StackitProvider interface {
 	ResetAuthorizationCustomEndpoint()
 	ResetAutomationCustomEndpoint()
 	ResetCdnCustomEndpoint()
+	ResetContainerRegistryCustomEndpoint()
 	ResetCredentialsPath()
 	ResetDefaultRegion()
 	ResetDnsCustomEndpoint()
@@ -250,6 +257,7 @@ type StackitProvider interface {
 	ResetRabbitmqCustomEndpoint()
 	ResetRedisCustomEndpoint()
 	ResetResourcemanagerCustomEndpoint()
+	ResetRunCommandCustomEndpoint()
 	ResetScfCustomEndpoint()
 	ResetSecretsmanagerCustomEndpoint()
 	ResetServerBackupCustomEndpoint()
@@ -445,6 +453,26 @@ func (j *jsiiProxy_StackitProvider) ConstructNodeMetadata() *map[string]interfac
 	_jsii_.Get(
 		j,
 		"constructNodeMetadata",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_StackitProvider) ContainerRegistryCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"containerRegistryCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_StackitProvider) ContainerRegistryCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"containerRegistryCustomEndpointInput",
 		&returns,
 	)
 	return returns
@@ -1080,6 +1108,26 @@ func (j *jsiiProxy_StackitProvider) ResourcemanagerCustomEndpointInput() *string
 	return returns
 }
 
+func (j *jsiiProxy_StackitProvider) RunCommandCustomEndpoint() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"runCommandCustomEndpoint",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_StackitProvider) RunCommandCustomEndpointInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"runCommandCustomEndpointInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_StackitProvider) ScfCustomEndpoint() *string {
 	var returns *string
 	_jsii_.Get(
@@ -1551,7 +1599,7 @@ func (j *jsiiProxy_StackitProvider) VpnCustomEndpointInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs stackit} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs stackit} Resource.
 func NewStackitProvider(scope constructs.Construct, id *string, config *StackitProviderConfig) StackitProvider {
 	_init_.Initialize()
 
@@ -1569,7 +1617,7 @@ func NewStackitProvider(scope constructs.Construct, id *string, config *StackitP
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs stackit} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs stackit} Resource.
 func NewStackitProvider_Override(s StackitProvider, scope constructs.Construct, id *string, config *StackitProviderConfig) {
 	_init_.Initialize()
 
@@ -1632,6 +1680,14 @@ func (j *jsiiProxy_StackitProvider)SetCdnCustomEndpoint(val *string) {
 	_jsii_.Set(
 		j,
 		"cdnCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_StackitProvider)SetContainerRegistryCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"containerRegistryCustomEndpoint",
 		val,
 	)
 }
@@ -1867,6 +1923,14 @@ func (j *jsiiProxy_StackitProvider)SetResourcemanagerCustomEndpoint(val *string)
 	_jsii_.Set(
 		j,
 		"resourcemanagerCustomEndpoint",
+		val,
+	)
+}
+
+func (j *jsiiProxy_StackitProvider)SetRunCommandCustomEndpoint(val *string) {
+	_jsii_.Set(
+		j,
+		"runCommandCustomEndpoint",
 		val,
 	)
 }
@@ -2231,6 +2295,14 @@ func (s *jsiiProxy_StackitProvider) ResetCdnCustomEndpoint() {
 	)
 }
 
+func (s *jsiiProxy_StackitProvider) ResetContainerRegistryCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetContainerRegistryCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
 func (s *jsiiProxy_StackitProvider) ResetCredentialsPath() {
 	_jsii_.InvokeVoid(
 		s,
@@ -2467,6 +2539,14 @@ func (s *jsiiProxy_StackitProvider) ResetResourcemanagerCustomEndpoint() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetResourcemanagerCustomEndpoint",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_StackitProvider) ResetRunCommandCustomEndpoint() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetRunCommandCustomEndpoint",
 		nil, // no parameters
 	)
 }

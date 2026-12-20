@@ -108,6 +108,10 @@ func (j *jsiiProxy_TelemetryrouterInstance) validateSetDisplayNameParameters(val
 	return nil
 }
 
+func (j *jsiiProxy_TelemetryrouterInstance) validateSetLabelsParameters(val *map[string]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_TelemetryrouterInstance) validateSetLifecycleParameters(val *cdktf.TerraformResourceLifecycle) error {
 	return nil
 }

@@ -108,6 +108,10 @@ func (j *jsiiProxy_LogsInstance) validateSetDisplayNameParameters(val *string) e
 	return nil
 }
 
+func (j *jsiiProxy_LogsInstance) validateSetLabelsParameters(val *map[string]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_LogsInstance) validateSetLifecycleParameters(val *cdktf.TerraformResourceLifecycle) error {
 	return nil
 }

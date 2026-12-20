@@ -44,7 +44,15 @@ func (l *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) vali
 	return nil
 }
 
+func (l *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) validatePutHttpHealthChecksParameters(value *LoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecks) error {
+	return nil
+}
+
 func (l *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) validateSetAltPortParameters(val *float64) error {
 	return nil
 }
 

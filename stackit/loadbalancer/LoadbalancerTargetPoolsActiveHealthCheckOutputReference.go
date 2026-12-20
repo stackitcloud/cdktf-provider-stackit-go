@@ -10,6 +10,9 @@ import (
 
 type LoadbalancerTargetPoolsActiveHealthCheckOutputReference interface {
 	cdktf.ComplexObject
+	AltPort() *float64
+	SetAltPort(val *float64)
+	AltPortInput() *float64
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -30,6 +33,8 @@ type LoadbalancerTargetPoolsActiveHealthCheckOutputReference interface {
 	HealthyThreshold() *float64
 	SetHealthyThreshold(val *float64)
 	HealthyThresholdInput() *float64
+	HttpHealthChecks() LoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksOutputReference
+	HttpHealthChecksInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
 	Interval() *string
@@ -76,7 +81,10 @@ type LoadbalancerTargetPoolsActiveHealthCheckOutputReference interface {
 	InterpolationAsList() cdktf.IResolvable
 	// Experimental.
 	InterpolationForAttribute(property *string) cdktf.IResolvable
+	PutHttpHealthChecks(value *LoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecks)
+	ResetAltPort()
 	ResetHealthyThreshold()
+	ResetHttpHealthChecks()
 	ResetInterval()
 	ResetIntervalJitter()
 	ResetTimeout()
@@ -94,6 +102,26 @@ type LoadbalancerTargetPoolsActiveHealthCheckOutputReference interface {
 // The jsii proxy struct for LoadbalancerTargetPoolsActiveHealthCheckOutputReference
 type jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference struct {
 	internal.Type__cdktfComplexObject
+}
+
+func (j *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) AltPort() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"altPort",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) AltPortInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"altPortInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) ComplexObjectIndex() interface{} {
@@ -151,6 +179,26 @@ func (j *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) Heal
 	_jsii_.Get(
 		j,
 		"healthyThresholdInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) HttpHealthChecks() LoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksOutputReference {
+	var returns LoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecksOutputReference
+	_jsii_.Get(
+		j,
+		"httpHealthChecks",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) HttpHealthChecksInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"httpHealthChecksInput",
 		&returns,
 	)
 	return returns
@@ -291,6 +339,17 @@ func NewLoadbalancerTargetPoolsActiveHealthCheckOutputReference_Override(l Loadb
 		"stackit.loadbalancer.LoadbalancerTargetPoolsActiveHealthCheckOutputReference",
 		[]interface{}{terraformResource, terraformAttribute},
 		l,
+	)
+}
+
+func (j *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference)SetAltPort(val *float64) {
+	if err := j.validateSetAltPortParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"altPort",
+		val,
 	)
 }
 
@@ -590,10 +649,37 @@ func (l *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) Inte
 	return returns
 }
 
+func (l *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) PutHttpHealthChecks(value *LoadbalancerTargetPoolsActiveHealthCheckHttpHealthChecks) {
+	if err := l.validatePutHttpHealthChecksParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		l,
+		"putHttpHealthChecks",
+		[]interface{}{value},
+	)
+}
+
+func (l *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) ResetAltPort() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetAltPort",
+		nil, // no parameters
+	)
+}
+
 func (l *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) ResetHealthyThreshold() {
 	_jsii_.InvokeVoid(
 		l,
 		"resetHealthyThreshold",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_LoadbalancerTargetPoolsActiveHealthCheckOutputReference) ResetHttpHealthChecks() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetHttpHealthChecks",
 		nil, // no parameters
 	)
 }

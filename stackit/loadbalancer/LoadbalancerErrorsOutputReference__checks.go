@@ -1,6 +1,6 @@
 //go:build !no_runtime_type_checking
 
-package datastackitskecluster
+package loadbalancer
 
 import (
 	"fmt"
@@ -10,7 +10,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateGetAnyMapAttributeParameters(terraformAttribute *string) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateGetAnyMapAttributeParameters(terraformAttribute *string) error {
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
 	}
@@ -18,7 +18,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateGetBooleanAttributeParameters(terraformAttribute *string) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateGetBooleanAttributeParameters(terraformAttribute *string) error {
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
 	}
@@ -26,7 +26,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateGetBooleanMapAttributeParameters(terraformAttribute *string) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateGetBooleanMapAttributeParameters(terraformAttribute *string) error {
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
 	}
@@ -34,7 +34,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateGetListAttributeParameters(terraformAttribute *string) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateGetListAttributeParameters(terraformAttribute *string) error {
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
 	}
@@ -42,7 +42,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateGetNumberAttributeParameters(terraformAttribute *string) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateGetNumberAttributeParameters(terraformAttribute *string) error {
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
 	}
@@ -50,7 +50,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateGetNumberListAttributeParameters(terraformAttribute *string) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateGetNumberListAttributeParameters(terraformAttribute *string) error {
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
 	}
@@ -58,7 +58,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateGetNumberMapAttributeParameters(terraformAttribute *string) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateGetNumberMapAttributeParameters(terraformAttribute *string) error {
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
 	}
@@ -66,7 +66,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateGetStringAttributeParameters(terraformAttribute *string) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateGetStringAttributeParameters(terraformAttribute *string) error {
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
 	}
@@ -74,7 +74,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
 	}
@@ -82,7 +82,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateInterpolationForAttributeParameters(property *string) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateInterpolationForAttributeParameters(property *string) error {
 	if property == nil {
 		return fmt.Errorf("parameter property is required, but nil was provided")
 	}
@@ -90,7 +90,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
+func (l *jsiiProxy_LoadbalancerErrorsOutputReference) validateResolveParameters(_context cdktf.IResolveContext) error {
 	if _context == nil {
 		return fmt.Errorf("parameter _context is required, but nil was provided")
 	}
@@ -98,7 +98,7 @@ func (d *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
+func (j *jsiiProxy_LoadbalancerErrorsOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
 	switch val.(type) {
 	case *string:
 		// ok
@@ -155,7 +155,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+func (j *jsiiProxy_LoadbalancerErrorsOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
@@ -163,7 +163,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateSetInternalValueParameters(val *DataStackitSkeClusterExtensionsArgus) error {
+func (j *jsiiProxy_LoadbalancerErrorsOutputReference) validateSetInternalValueParameters(val *LoadbalancerErrors) error {
 	if err := _jsii_.ValidateStruct(val, func() string { return "parameter val" }); err != nil {
 		return err
 	}
@@ -171,7 +171,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateSetTerraformAttributeParameters(val *string) error {
+func (j *jsiiProxy_LoadbalancerErrorsOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
@@ -179,7 +179,7 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validateSetTerraformResourceParameters(val cdktf.IInterpolatingParent) error {
+func (j *jsiiProxy_LoadbalancerErrorsOutputReference) validateSetTerraformResourceParameters(val cdktf.IInterpolatingParent) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
@@ -187,13 +187,21 @@ func (j *jsiiProxy_DataStackitSkeClusterExtensionsArgusOutputReference) validate
 	return nil
 }
 
-func validateNewDataStackitSkeClusterExtensionsArgusOutputReferenceParameters(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string) error {
+func validateNewLoadbalancerErrorsOutputReferenceParameters(terraformResource cdktf.IInterpolatingParent, terraformAttribute *string, complexObjectIndex *float64, complexObjectIsFromSet *bool) error {
 	if terraformResource == nil {
 		return fmt.Errorf("parameter terraformResource is required, but nil was provided")
 	}
 
 	if terraformAttribute == nil {
 		return fmt.Errorf("parameter terraformAttribute is required, but nil was provided")
+	}
+
+	if complexObjectIndex == nil {
+		return fmt.Errorf("parameter complexObjectIndex is required, but nil was provided")
+	}
+
+	if complexObjectIsFromSet == nil {
+		return fmt.Errorf("parameter complexObjectIsFromSet is required, but nil was provided")
 	}
 
 	return nil

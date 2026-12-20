@@ -9,7 +9,7 @@ import (
 	"github.com/hashicorp/terraform-cdk-go/cdktf"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/telemetryrouter_instance stackit_telemetryrouter_instance}.
+// Represents a {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/telemetryrouter_instance stackit_telemetryrouter_instance}.
 type TelemetryrouterInstance interface {
 	cdktf.TerraformResource
 	// Experimental.
@@ -47,6 +47,9 @@ type TelemetryrouterInstance interface {
 	FriendlyUniqueId() *string
 	Id() *string
 	InstanceId() *string
+	Labels() *map[string]*string
+	SetLabels(val *map[string]*string)
+	LabelsInput() *map[string]*string
 	// Experimental.
 	Lifecycle() *cdktf.TerraformResourceLifecycle
 	// Experimental.
@@ -123,6 +126,7 @@ type TelemetryrouterInstance interface {
 	PutFilter(value *TelemetryrouterInstanceFilter)
 	ResetDescription()
 	ResetFilter()
+	ResetLabels()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -315,6 +319,26 @@ func (j *jsiiProxy_TelemetryrouterInstance) InstanceId() *string {
 	return returns
 }
 
+func (j *jsiiProxy_TelemetryrouterInstance) Labels() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labels",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_TelemetryrouterInstance) LabelsInput() *map[string]*string {
+	var returns *map[string]*string
+	_jsii_.Get(
+		j,
+		"labelsInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_TelemetryrouterInstance) Lifecycle() *cdktf.TerraformResourceLifecycle {
 	var returns *cdktf.TerraformResourceLifecycle
 	_jsii_.Get(
@@ -456,7 +480,7 @@ func (j *jsiiProxy_TelemetryrouterInstance) Uri() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/telemetryrouter_instance stackit_telemetryrouter_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/telemetryrouter_instance stackit_telemetryrouter_instance} Resource.
 func NewTelemetryrouterInstance(scope constructs.Construct, id *string, config *TelemetryrouterInstanceConfig) TelemetryrouterInstance {
 	_init_.Initialize()
 
@@ -474,7 +498,7 @@ func NewTelemetryrouterInstance(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.124.0/docs/resources/telemetryrouter_instance stackit_telemetryrouter_instance} Resource.
+// Create a new {@link https://registry.terraform.io/providers/stackitcloud/stackit/0.125.0/docs/resources/telemetryrouter_instance stackit_telemetryrouter_instance} Resource.
 func NewTelemetryrouterInstance_Override(t TelemetryrouterInstance, scope constructs.Construct, id *string, config *TelemetryrouterInstanceConfig) {
 	_init_.Initialize()
 
@@ -541,6 +565,17 @@ func (j *jsiiProxy_TelemetryrouterInstance)SetForEach(val cdktf.ITerraformIterat
 	_jsii_.Set(
 		j,
 		"forEach",
+		val,
+	)
+}
+
+func (j *jsiiProxy_TelemetryrouterInstance)SetLabels(val *map[string]*string) {
+	if err := j.validateSetLabelsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"labels",
 		val,
 	)
 }
@@ -973,6 +1008,14 @@ func (t *jsiiProxy_TelemetryrouterInstance) ResetFilter() {
 	_jsii_.InvokeVoid(
 		t,
 		"resetFilter",
+		nil, // no parameters
+	)
+}
+
+func (t *jsiiProxy_TelemetryrouterInstance) ResetLabels() {
+	_jsii_.InvokeVoid(
+		t,
+		"resetLabels",
 		nil, // no parameters
 	)
 }
